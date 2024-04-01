@@ -1,1 +1,3 @@
 Welcome to the AutotaskAPI wiki!
+
+This repository holds personal tweaks I've made to the Autotask API module that Kelvin publishes that adds the ability to download PDF copies of invoices created in Autotask using the InvoicePDF API option that's a part of the Invoices entity. Links to the documentation that Autotask provides for this API are on the [[InvoicePDF reference in Autotask REST API]] page.
